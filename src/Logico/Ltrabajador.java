@@ -22,7 +22,7 @@ public class Ltrabajador {
     public DefaultTableModel mostrar(String buscar) {
         DefaultTableModel modelo;
 
-        String[] titulos = {"ID", "NOMBRE", "PATERNO", "MATERNO", "F_NACIMIENTO", "TELEFONO", "CORREO", "LOGIN", "CONTRASEÑA", "ACCESO", "SUELDO"};
+        String[] titulos = {"ID", "Nombre", "Apellido paterno", "Apellido materno", "Nacimiento", "Teléfono", "Correo", "Usuario", "Contraseña", "Acceso", "Sueldo"};
         String[] registro = new String[11];
         totalregistros = 0;
         modelo = new DefaultTableModel(null, titulos);

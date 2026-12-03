@@ -20,7 +20,7 @@ public class Lcuarto {
     public DefaultTableModel mostrar(String buscar) {
 
         DefaultTableModel modelo;
-        String[] titulos = {"ID", "NO.CUARTO", "PISO", "DESCRIPCION", "CARACTERISTICAS", "PRECIOXDOA", "ESTADO", "TIPO","NOIMAGEN"};
+        String[] titulos = {"ID", "Cuarto", "Piso", "Descripción", "Características", "Precio por día", "Estado", "Tipo", "Imagen"};
         String[] registro = new String[9];
 
         totalregistros = 0;
@@ -63,7 +63,7 @@ public class Lcuarto {
     public DefaultTableModel mostrar(String buscar, String T) {
 
         DefaultTableModel modelo;
-        String[] titulos = {"ID", "NO.CUARTO", "PISO", "DESCRIPCION", "CARACTERISTICAS", "PRECIOXDOA", "ESTADO", "TIPO"};
+        String[] titulos = {"ID", "Cuarto", "Piso", "Descripción", "Características", "Precio por día", "Estado", "Tipo"};
         String[] registro = new String[9];
 
         totalregistros = 0;

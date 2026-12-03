@@ -18,7 +18,7 @@ public class Lreserva {
     public DefaultTableModel mostrar(String buscar) {
         DefaultTableModel modelo;
 
-        String[] titulos = {"ID", "IDCUARTO", "NUMERO", "IDCLIENTE", "CLIENTE", "IDTRABAJADOR", "TRABAJADOR", "FECHA_R", "FECHA_E", "FECHA_S", "COSTO", "ESTADO", "TIPO"};
+        String[] titulos = {"ID", "ID cuarto", "Cuarto", "ID cliente", "Cliente", "ID trabajador", "Atendió", "Reservada", "Entrada", "Salida", "Costo", "Estado", "Tipo"};
         String[] registro = new String[13];
         totalregistros = 0;
         modelo = new DefaultTableModel(null, titulos);

@@ -221,7 +221,8 @@ public class Trabajador extends javax.swing.JFrame {
         jPanel1.add(jtfBuscar);
         jtfBuscar.setBounds(60, 80, 120, 22);
 
-        jButton1.setText("jButton1");
+        jButton1.setText("🔎");
+        jButton1.setToolTipText("Buscar");
         jButton1.addActionListener(new java.awt.event.ActionListener() {
             public void actionPerformed(java.awt.event.ActionEvent evt) {
                 jButton1ActionPerformed(evt);
@@ -253,7 +254,8 @@ public class Trabajador extends javax.swing.JFrame {
         jPanel1.add(jbGuardar);
         jbGuardar.setBounds(20, 350, 80, 23);
 
-        jbSalir2.setText("jButton1");
+        jbSalir2.setText("✕");
+        jbSalir2.setToolTipText("Cerrar");
         jbSalir2.addActionListener(new java.awt.event.ActionListener() {
             public void actionPerformed(java.awt.event.ActionEvent evt) {
                 jbSalir2ActionPerformed(evt);

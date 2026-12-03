@@ -44,7 +44,7 @@
   <script type="module">
     // /app/ es la raíz del servidor web dentro del sistema de archivos virtual de CheerpJ
     const base = "/app" + location.pathname.replace(/[^/]*$/, "") + "app/";
-    const classPath = ["sistema-reservas-hotel.jar", "lib/h2-2.2.224.jar", "lib/jcalendar-1.4.jar"]
+    const classPath = ["sistema-reservas-hotel.jar", "lib/h2-2.2.224.jar", "lib/jcalendar-1.4.jar", "lib/flatlaf-3.5.4.jar"]
       .map((f) => base + f).join(":");
 
     await cheerpjInit({ version: 8 });

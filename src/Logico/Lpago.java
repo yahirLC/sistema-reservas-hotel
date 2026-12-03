@@ -21,7 +21,7 @@ public class Lpago {
     public DefaultTableModel mostrar(String buscar) {
         DefaultTableModel modelo;
 
-        String[] titulos = {"IDPAGO", "TIPO", "MONTO", "IDRESERVACION", "F_PAGO", "IVA","TOTAL"};
+        String[] titulos = {"Folio", "Tipo", "Monto", "Reservación", "Fecha de pago", "IVA", "Total"};
         String[] registro = new String[7];
 
         totalregistros = 0;
@@ -62,7 +62,7 @@ public class Lpago {
     public DefaultTableModel mostrar() {
         DefaultTableModel modelo;
 
-        String[] titulos = {"IDPAGO", "TIPO", "MONTO", "IDRESERVACION", "F_PAGO", "IVA","TOTAL"};
+        String[] titulos = {"Folio", "Tipo", "Monto", "Reservación", "Fecha de pago", "IVA", "Total"};
         String[] registro = new String[7];
 
         totalregistros = 0;

@@ -19,7 +19,7 @@ Aplicación de escritorio en **Java Swing** para administrar la operación de un
 
 | Capa | Tecnología |
 |---|---|
-| Interfaz | Java Swing (NetBeans GUI Builder), JCalendar |
+| Interfaz | Java Swing (NetBeans GUI Builder), FlatLaf, JCalendar |
 | Lógica y datos | JDBC, SQL |
 | Base de datos | H2 embebida en modo compatible con MySQL (versión original: MySQL/MariaDB) |
 | Web | CheerpJ (ejecuta la JVM en el navegador con WebAssembly), GitHub Pages |
@@ -53,7 +53,7 @@ La base de datos se crea sola en memoria al iniciar, así que no hace falta inst
 
 ```
 ├── src/               Código fuente y recursos
-├── lib/               Dependencias (H2, JCalendar)
+├── lib/               Dependencias (H2, FlatLaf, JCalendar)
 ├── database/          Modelo entidad-relación (MySQL Workbench)
 ├── recursos/          Fotos de ejemplo de los cuartos
 ├── docs/              Versión web publicada en GitHub Pages

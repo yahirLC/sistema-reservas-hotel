@@ -4,8 +4,91 @@ public class Menu extends javax.swing.JFrame {
 
     public Menu() {
         initComponents();
+        mejorarDiseno();
         this.setLocationRelativeTo(null);
 
+    }
+
+    // Reacomoda los componentes generados en un diseño más claro:
+    // encabezado con el nombre y rol del usuario, y botones grandes en cuadrícula.
+    private void mejorarDiseno() {
+        java.awt.Color turquesa = new java.awt.Color(0x2E8B84);
+        java.awt.Color blanco = java.awt.Color.WHITE;
+        java.awt.Container c = getContentPane();
+        c.setBackground(new java.awt.Color(0xF6F9F9));
+
+        // las etiquetas fijas ya no hacen falta
+        jLabel1.setVisible(false);
+        jLabel2.setVisible(false);
+        jLabel3.setVisible(false);
+        jLabel4.setVisible(false);
+
+        // encabezado: "Admin Demo Hotel" y debajo "Rol: Admin · ID: 1"
+        javax.swing.JPanel encabezado = new javax.swing.JPanel(null);
+        encabezado.setBackground(turquesa);
+        encabezado.setBounds(0, 0, 520, 92);
+
+        javax.swing.JLabel hola = new javax.swing.JLabel("Bienvenido(a)");
+        hola.setForeground(new java.awt.Color(0xD9F0EE));
+        hola.setFont(hola.getFont().deriveFont(13f));
+        hola.setBounds(24, 14, 300, 18);
+        encabezado.add(hola);
+
+        javax.swing.JPanel nombre = new javax.swing.JPanel(new java.awt.FlowLayout(java.awt.FlowLayout.LEFT, 6, 0));
+        nombre.setOpaque(false);
+        nombre.setBounds(18, 34, 480, 30);
+        for (javax.swing.JLabel l : new javax.swing.JLabel[]{jlNombre, jlPaterno, jlMaterno}) {
+            c.remove(l);
+            l.setForeground(blanco);
+            l.setFont(l.getFont().deriveFont(java.awt.Font.BOLD, 20f));
+            nombre.add(l);
+        }
+        encabezado.add(nombre);
+
+        javax.swing.JPanel datos = new javax.swing.JPanel(new java.awt.FlowLayout(java.awt.FlowLayout.LEFT, 6, 0));
+        datos.setOpaque(false);
+        datos.setBounds(18, 64, 480, 20);
+        javax.swing.JLabel rol = new javax.swing.JLabel("Rol:");
+        javax.swing.JLabel id = new javax.swing.JLabel("   ·   ID:");
+        for (javax.swing.JLabel l : new javax.swing.JLabel[]{rol, jlAcceso, id, jlIDPersona}) {
+            c.remove(l);
+            l.setForeground(new java.awt.Color(0xD9F0EE));
+            l.setFont(l.getFont().deriveFont(13f));
+            datos.add(l);
+        }
+        encabezado.add(datos);
+        c.add(encabezado);
+
+        jLabel6.setText("¿Qué deseas hacer?");
+        jLabel6.setFont(jLabel6.getFont().deriveFont(java.awt.Font.BOLD, 14f));
+        jLabel6.setForeground(new java.awt.Color(0x1C2733));
+        jLabel6.setBounds(24, 108, 300, 20);
+
+        // botones grandes en cuadrícula de 3 x 2
+        jbReservacion.setText("Reservaciones");
+        jButton1.setText("Pagos");
+        jbClientes.setText("Clientes");
+        jbCuartos.setText("Cuartos");
+        jbTrabajadores.setText("Trabajadores");
+        jbEliminados.setText("Clientes eliminados");
+        javax.swing.JButton[] botones = {jbReservacion, jButton1, jbClientes, jbCuartos, jbTrabajadores, jbEliminados};
+        for (int i = 0; i < botones.length; i++) {
+            javax.swing.JButton b = botones[i];
+            b.setFont(b.getFont().deriveFont(java.awt.Font.BOLD, 13f));
+            b.setFocusPainted(false);
+            b.setMargin(new java.awt.Insets(2, 4, 2, 4));
+            b.setCursor(java.awt.Cursor.getPredefinedCursor(java.awt.Cursor.HAND_CURSOR));
+            b.setBounds(24 + (i % 3) * 160, 138 + (i / 3) * 74, 148, 62);
+        }
+        jbReservacion.setBackground(turquesa);
+        jbReservacion.setForeground(blanco);
+
+        jButton5.setText("Cerrar sesión");
+        jButton5.setBounds(372, 300, 124, 32);
+
+        setPreferredSize(null);
+        c.setPreferredSize(new java.awt.Dimension(520, 352));
+        pack();
     }
 
     @SuppressWarnings("unchecked")

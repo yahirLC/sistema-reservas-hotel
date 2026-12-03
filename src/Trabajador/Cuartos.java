@@ -280,7 +280,8 @@ public class Cuartos extends javax.swing.JFrame {
         jPanel1.add(jtfPrecioPorDia);
         jtfPrecioPorDia.setBounds(430, 260, 80, 22);
 
-        jbImagen.setText("jButton1");
+        jbImagen.setText("…");
+        jbImagen.setToolTipText("Elegir imagen");
         jbImagen.addActionListener(new java.awt.event.ActionListener() {
             public void actionPerformed(java.awt.event.ActionEvent evt) {
                 jbImagenActionPerformed(evt);
@@ -289,7 +290,8 @@ public class Cuartos extends javax.swing.JFrame {
         jPanel1.add(jbImagen);
         jbImagen.setBounds(470, 230, 20, 20);
 
-        jbSalir.setText("jButton1");
+        jbSalir.setText("✕");
+        jbSalir.setToolTipText("Cerrar");
         jbSalir.addActionListener(new java.awt.event.ActionListener() {
             public void actionPerformed(java.awt.event.ActionEvent evt) {
                 jbSalirActionPerformed(evt);

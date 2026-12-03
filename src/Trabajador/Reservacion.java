@@ -314,7 +314,8 @@ public class Reservacion extends javax.swing.JFrame {
         jPanel1.add(jLabel9);
         jLabel9.setBounds(750, 230, 110, 20);
 
-        jButton1.setText("jButton1");
+        jButton1.setText("🔎");
+        jButton1.setToolTipText("Buscar");
         jButton1.addActionListener(new java.awt.event.ActionListener() {
             public void actionPerformed(java.awt.event.ActionEvent evt) {
                 jButton1ActionPerformed(evt);
@@ -428,7 +429,8 @@ public class Reservacion extends javax.swing.JFrame {
         jPanel1.add(jbPagar);
         jbPagar.setBounds(700, 290, 90, 23);
 
-        jbSalir.setText("jButton1");
+        jbSalir.setText("✕");
+        jbSalir.setToolTipText("Cerrar");
         jbSalir.addActionListener(new java.awt.event.ActionListener() {
             public void actionPerformed(java.awt.event.ActionEvent evt) {
                 jbSalirActionPerformed(evt);

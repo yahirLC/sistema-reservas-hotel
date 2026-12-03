@@ -16,13 +16,6 @@ public class Bienvenida extends javax.swing.JFrame {
         //icono de la ventana
         setIconImage(getIconImage());
 
-        //aqui cambio el tema a "Metal look and feel
-        try {
-            UIManager.setLookAndFeel("javax.swing.plaf.metal.MetalLookAndFeel");
-        } catch (Exception e) {
-            e.printStackTrace();
-        }
-
     }
 
     //aqui es donde se cambia el icono

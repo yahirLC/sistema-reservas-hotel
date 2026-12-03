@@ -70,10 +70,10 @@ CREATE TABLE pago (
 
 -- Usuarios de demostración: admin / admin y recepcion / 1234
 INSERT INTO persona (idPersona, nombre, a_paterno, a_materno, fecha_nacimiento, telefono, correo) VALUES
-(1, 'Admin', 'Demo', 'Hotel', 'Mon Jan 01 00:00:00 CST 1990', '2290000001', 'admin@hotel.demo'),
-(2, 'Laura', 'Recepción', 'Demo', 'Sat Jun 15 00:00:00 CST 1996', '2290000002', 'recepcion@hotel.demo'),
-(3, 'Carlos', 'Pérez', 'Gómez', 'Tue Mar 10 00:00:00 CST 1985', '2291112233', 'carlos@correo.demo'),
-(4, 'María', 'López', 'Hernández', 'Fri Aug 22 00:00:00 CST 1992', '2294445566', 'maria@correo.demo');
+(1, 'Admin', 'Demo', 'Hotel', '01/01/1990', '2290000001', 'admin@hotel.demo'),
+(2, 'Laura', 'Recepción', 'Demo', '15/06/1996', '2290000002', 'recepcion@hotel.demo'),
+(3, 'Carlos', 'Pérez', 'Gómez', '10/03/1985', '2291112233', 'carlos@correo.demo'),
+(4, 'María', 'López', 'Hernández', '22/08/1992', '2294445566', 'maria@correo.demo');
 
 INSERT INTO trabajador (idPersona, login, contraseña, acceso, sueldo) VALUES
 (1, 'admin', 'admin', 'Admin', 15000.00),
