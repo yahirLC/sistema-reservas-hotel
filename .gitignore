@@ -1,0 +1,13 @@
+# Compilación local
+build/
+dist/
+
+# IDEs
+nbproject/private/
+.idea/
+.vscode/
+*.iml
+
+# Sistema
+Thumbs.db
+.DS_Store

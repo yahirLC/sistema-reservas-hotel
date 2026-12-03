@@ -1,0 +1,57 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Sistema de Reservas para Hotel — Demo en el navegador</title>
+  <meta name="description" content="Aplicación de escritorio en Java Swing para gestionar reservas, cuartos, clientes y pagos de un hotel, ejecutándose en el navegador.">
+  <style>
+    :root { --azul: #1f5f8b; --texto: #1c2733; --suave: #5b6b7a; --borde: #d9e1e8; }
+    * { box-sizing: border-box; }
+    body { margin: 0; font-family: system-ui, -apple-system, "Segoe UI", Roboto, sans-serif; color: var(--texto); background: #f4f7fa; }
+    header { background: var(--azul); color: #fff; padding: 18px 24px; }
+    header h1 { margin: 0; font-size: 1.35rem; font-weight: 600; }
+    header p { margin: 4px 0 0; opacity: .85; font-size: .95rem; }
+    main { max-width: 1240px; margin: 0 auto; padding: 18px 24px 28px; }
+    .info { display: flex; flex-wrap: wrap; gap: 12px 28px; align-items: center; background: #fff; border: 1px solid var(--borde); border-radius: 8px; padding: 12px 16px; margin-bottom: 14px; font-size: .92rem; }
+    .info b { font-weight: 600; }
+    code { background: #eef3f7; padding: 1px 6px; border-radius: 4px; font-size: .9em; }
+    #pantalla { position: relative; width: 100%; height: 760px; background: #fff; border: 1px solid var(--borde); border-radius: 8px; overflow: hidden; }
+    #cargando { position: absolute; inset: 0; display: grid; place-items: center; color: var(--suave); font-size: .95rem; pointer-events: none; }
+    footer { margin-top: 12px; display: flex; flex-wrap: wrap; justify-content: space-between; gap: 8px; color: var(--suave); font-size: .85rem; }
+    a { color: var(--azul); }
+  </style>
+</head>
+<body>
+  <header>
+    <h1>Sistema de Reservas para Hotel</h1>
+    <p>Aplicación de escritorio en Java Swing, ejecutándose directamente en tu navegador.</p>
+  </header>
+  <main>
+    <div class="info">
+      <span><b>Usuario:</b> <code>admin</code> &nbsp;<b>Contraseña:</b> <code>admin</code></span>
+      <span>Los datos son de demostración y se reinician al recargar la página.</span>
+      <span>La primera carga puede tardar unos segundos.</span>
+    </div>
+    <div id="pantalla"><div id="cargando">Iniciando Java en el navegador…</div></div>
+    <footer>
+      <span>Código fuente: <a href="https://github.com/yahirLC/sistema-reservas-hotel">github.com/yahirLC/sistema-reservas-hotel</a></span>
+      <span>Built with <a href="https://cheerpj.com/" target="_blank" rel="noopener">CheerpJ</a></span>
+    </footer>
+  </main>
+
+  <script src="https://cjrtnc.leaningtech.com/5.0/loader.js"></script>
+  <script type="module">
+    // /app/ es la raíz del servidor web dentro del sistema de archivos virtual de CheerpJ
+    const base = "/app" + location.pathname.replace(/[^/]*$/, "") + "app/";
+    const classPath = ["sistema-reservas-hotel.jar", "lib/h2-2.2.224.jar", "lib/jcalendar-1.4.jar"]
+      .map((f) => base + f).join(":");
+
+    await cheerpjInit({ version: 8 });
+    const pantalla = document.getElementById("pantalla");
+    cheerpjCreateDisplay(-1, -1, pantalla);
+    document.getElementById("cargando").remove();
+    await cheerpjRunMain("Cliente.Hotel", classPath);
+  </script>
+</body>
+</html>
